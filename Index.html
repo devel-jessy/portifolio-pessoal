@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+    <title>Jéssica Batista</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo"><a href="index.html">Jéssica Batista</a></h1>
+
+            <nav class="site-nav" aria-label="Navegação primária">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html" aria-current="page">Sobre</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+
+            <!-- Botão Menu (Hambúrguer) -->
+            <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 50 50"
+                    style="fill:#F25081;">
+                    <path
+                        d="M 5 8 A 2.0002 2.0002 0 1 0 5 12 L 45 12 A 2.0002 2.0002 0 1 0 45 8 L 5 8 z M 5 23 A 2.0002 2.0002 0 1 0 5 27 L 45 27 A 2.0002 2.0002 0 1 0 45 23 L 5 23 z M 5 38 A 2.0002 2.0002 0 1 0 5 42 L 45 42 A 2.0002 2.0002 0 1 0 45 38 L 5 38 z">
+                    </path>
+                </svg>
+            </button>
+
+            <button class="botao-tema" id="botaoTema" type="button" aria-pressed="false">
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="content" class="site-main">
+        <section class="bemvindo-conteiner">
+            <div class="bemvindo-textos">
+                <h2>Bem-vindo(a) ao meu site!</h2>
+                <p>Este é um espaço feito para compartilhar um pouco sobre mim, meus projetos e contato.</p>
+            </div>
+            <figure class="foto-jessica">
+                <img src="img/picture.webp " alt="Foto de Jessica" />
+            </figure>
+        </section>
+
+        <section class="destaques">
+            <h3>Destaques</h3>
+            <p>Alguns pontos interessantes sobre mim e o que estou aprendendo.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Jéssica Batista. Todos os direitos reservados.</p>
+            <p>Data e hora atual: <time id="dateTime" aria-live="polite">—</time></p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+
+</body>
+
+</html>
